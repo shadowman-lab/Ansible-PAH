@@ -4,5 +4,5 @@
   ansible.builtin.include_tasks: sync_verify.yml
   loop:
     - rh-certified
-    - community
+    # - community
     - validated
